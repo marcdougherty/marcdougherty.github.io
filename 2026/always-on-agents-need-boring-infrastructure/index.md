@@ -1,5 +1,5 @@
 # Always-On Agents Need Boring Infrastructure
-*November 25, 2026*
+*December 9, 2026*
 
 
 > [!TIP]

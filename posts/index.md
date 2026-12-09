@@ -3,6 +3,8 @@
 
 ## Pages
 
+- [Always-On Agents Need Boring Infrastructure](https://www.marcdougherty.com/2026/always-on-agents-need-boring-infrastructure/index.md)
+
 - [ATO Reflections](https://www.marcdougherty.com/2026/ato-reflections/index.md)
 
 - [Conferences, QR Codes and Quirk](https://www.marcdougherty.com/2026/conferences-qr-codes-and-quirk/index.md)
@@ -12,8 +14,6 @@
 - [Serving Markdown from Hugo for better AI legibility](https://www.marcdougherty.com/2026/serving-markdown-from-hugo-for-better-ai-legibility/index.md)
 
 - [Talking to Agents with a2a (as a human!)](https://www.marcdougherty.com/2026/talking-to-agents-with-a2a-as-a-human/index.md)
-
-- [Always-On Agents Need Boring Infrastructure](https://www.marcdougherty.com/2026/always-on-agents-need-boring-infrastructure/index.md)
 
 - [Visual Agent Control with QMCP](https://www.marcdougherty.com/2026/visual-agent-control-with-qmcp/index.md)
 
