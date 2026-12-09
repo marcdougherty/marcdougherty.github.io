@@ -1,6 +1,5 @@
 ---
 title: "Always-On Agents Need Boring Infrastructure"
-date: 2026-11-25
 tags: ["AI", "Agents", "Infrastructure", "thoughts"]
 summary: >
     Anthropic's guide to building always-on agents lays out five core
