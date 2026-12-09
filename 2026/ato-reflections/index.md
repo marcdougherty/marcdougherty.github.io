@@ -1,5 +1,5 @@
 # ATO Reflections
-*November 5, 2026*
+*December 9, 2026*
 
 
 A couple weeks ago, I spoke at [All Things Open](http://allthingsopen.org) in
@@ -7,7 +7,7 @@ Raleigh, NC. It was my first time at this conference, and it won't be my last.
 The overall vibe of this event was different from many of the other tech events
 I attend, because ATO focuses on the human parts of open source -- community.
 
-<!-- more -->
+<!--more-->
 
 ## Open source is alive and well
 

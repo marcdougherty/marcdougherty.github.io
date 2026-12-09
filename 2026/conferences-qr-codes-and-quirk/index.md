@@ -1,5 +1,5 @@
 # Conferences, QR Codes and Quirk
-*October 21, 2026*
+*December 9, 2026*
 
 
 I attended [AllThingsOpen](http://allthingsopen.org) this week, and I remembered
@@ -7,7 +7,7 @@ how important it is to have hallway conversations to build community. And that
 curious folks ask a lot of questions that can be answered with the right link --
 but how do you share links in Real Life?
 
-<!-- more -->
+<!--more-->
 
 I try to include the **most likely** links in a slide appendix if the questions
 come up during the talk. But what about the hallway conversations that have

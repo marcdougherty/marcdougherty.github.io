@@ -1,5 +1,5 @@
 # Talking to Agents with a2a (as a human!)
-*September 30, 2026*
+*December 9, 2026*
 
 
 If you're building your own Agent, how do you communicate with it?  It seems
@@ -8,7 +8,7 @@ seems to be missing.
 I think [A2A](http://a2a-protocol.org) is the right tool for the job, especially when combined with
 [a2ui](http://a2ui.org)
 
-<!-- more -->
+<!--more-->
 
 Every Agent framework I've tried has their own custom API, so there's a bit of framework lock-in today when you integrate agents with a frontend.
 The closest thing we have to a "standard" agent API is the OpenAI
