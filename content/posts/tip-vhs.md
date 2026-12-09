@@ -10,7 +10,7 @@ format, and now my screenshot is out of date.
 If you struggle with this too, let me introduce
 [`vhs`](https://github.com/charmbracelet/vhs).
 
-<!-- more -->
+<!--more-->
 
 `vhs` (named for the VHS video cartridge format) turns a simple scripting
 language into animated gifs. Want to see how it works? Let's *rewind* and start

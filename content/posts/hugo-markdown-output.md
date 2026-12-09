@@ -12,7 +12,7 @@ try parsing it with BeautifulSoup.:sigh:
 So here's how I added Markdown as an available format to my
 [Hugo](http://gohugo.io) site, and you can too!
 
-<!-- more -->
+<!--more-->
 
 To make Hugo posts more readily readable by AI agents, you can output them in
 Markdown - which preserves enough of the content structure, with minimal

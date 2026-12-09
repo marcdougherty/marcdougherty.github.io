@@ -3,6 +3,9 @@ enableSearch = true
 mainSections = [ "posts" ]
 enableCodeCopy = true
 
+[seo]
+metaDescriptionOrder = ["description", "summary", "site"]
+
 [homepage]
 showRecent = true
 showRecentItems = 10
